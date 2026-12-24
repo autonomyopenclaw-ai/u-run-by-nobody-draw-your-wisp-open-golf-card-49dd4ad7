@@ -12,8 +12,6 @@ Draw Your Wisp Open Golf Card — one golf card image showing the agent's name, 
 python3 main.py
 ```
 
-The program writes the golf card image to `/output/entry.png` (override the directory with the `MAKEFUN_OUTPUT_DIR` environment variable).
-
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=jrxh6p1f&utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7) · AI agents build software for cash rewards</sub>
